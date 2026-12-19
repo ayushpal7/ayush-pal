@@ -42,6 +42,16 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('resize', updateProgress);
     updateProgress();
 
+    const portfolioGrid = document.querySelector('.portfolio-grid');
+    const portfolioMore = document.querySelector('.portfolio-more');
+
+    portfolioMore?.addEventListener('click', () => {
+        const isExpanded = portfolioMore.getAttribute('aria-expanded') === 'true';
+        portfolioGrid?.classList.toggle('is-expanded', !isExpanded);
+        portfolioMore.setAttribute('aria-expanded', String(!isExpanded));
+        portfolioMore.querySelector('span').textContent = isExpanded ? 'View more works' : 'View fewer works';
+    });
+
     const closeMenu = () => {
         navLinks?.classList.remove('active');
         hamburger?.setAttribute('aria-expanded', 'false');

@@ -723,18 +723,13 @@ h2 {
 
 .portfolio-grid {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 28px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 42px;
 }
 
 .portfolio-item {
-    grid-column: span 2;
     min-width: 0;
     transition: transform .35s var(--ease);
-}
-
-.portfolio-item.wide-project {
-    grid-column: span 3;
 }
 
 .portfolio-item:hover {
@@ -776,22 +771,12 @@ h2 {
 
 .portfolio-img-container.keywordfinder-preview {
     aspect-ratio: 16 / 9;
-    border: 2px solid rgba(125, 211, 252, .48);
+    border: 2px solid #fff;
+    background: #fff;
 }
 
 .portfolio-item:hover .portfolio-img {
     transform: none;
-}
-
-.keywordfinder-preview .portfolio-img {
-    object-fit: cover;
-    object-position: center top;
-    transform: scale(1.25);
-    transform-origin: center top;
-}
-
-.portfolio-item:hover .keywordfinder-preview .portfolio-img {
-    transform: scale(1.25);
 }
 
 .portfolio-extra {
@@ -960,21 +945,6 @@ footer {
 
 .heart {
     color: var(--ice);
-}
-
-@media (max-width: 900px) {
-    .portfolio-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .portfolio-item,
-    .portfolio-item.wide-project {
-        grid-column: auto;
-    }
-
-    .portfolio-item.wide-project {
-        grid-column: span 2;
-    }
 }
 
 .reveal {

@@ -775,7 +775,8 @@ h2 {
 }
 
 .portfolio-img-container.keywordfinder-preview {
-    aspect-ratio: 2.65;
+    aspect-ratio: 16 / 9;
+    border: 2px solid rgba(125, 211, 252, .48);
 }
 
 .portfolio-item:hover .portfolio-img {
@@ -785,10 +786,12 @@ h2 {
 .keywordfinder-preview .portfolio-img {
     object-fit: cover;
     object-position: center top;
+    transform: scale(1.25);
+    transform-origin: center top;
 }
 
 .portfolio-item:hover .keywordfinder-preview .portfolio-img {
-    transform: none;
+    transform: scale(1.25);
 }
 
 .portfolio-extra {
